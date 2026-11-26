@@ -1,6 +1,6 @@
-# RhymeMapper
+# RhymeMap
 
-**See how a song rhymes.** Paste a YouTube link and RhymeMapper finds the
+**See how a song rhymes.** Paste a YouTube link and RhymeMap finds the
 lyrics, breaks every word into syllables, and colours the ones that rhyme — then
 plays the track back with the rhymes lighting up in time.
 
@@ -136,7 +136,7 @@ step. All of them switch off under `prefers-reduced-motion`.
 
 The design system is written down in [docs/DESIGN.md](./docs/DESIGN.md). Its one
 idea: **the analysis is the album art.** Music players go achromatic so cover art
-can supply the colour; RhymeMapper has no cover art, it has phonetics, so the
+can supply the colour; RhymeMap has no cover art, it has phonetics, so the
 chrome stays near-black and every hue on screen is computed from the sound.
 
 ---
@@ -259,4 +259,4 @@ Full notes, including what changes when YouTube refuses a datacentre address:
 [MIT](./LICENSE).
 
 Lyrics in `dataset/` are excerpts used for analysis and remain the property of
-their authors. RhymeMapper never downloads or redistributes audio.
+their authors. RhymeMap never downloads or redistributes audio.
